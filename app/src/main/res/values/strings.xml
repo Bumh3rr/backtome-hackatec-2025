@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">BackToMe</string>
+
+    <string name="luminyx">2025 Luminyx ®</string>
+    <string name="created_account">Crear Cuenta</string>
+    <string name="not_have_account">¿No tienes una cuenta?</string>
+    <string name="login">Iniciar Sesión</string>
+    <string name="login_name">Inicio de Sesión</string>
+    <string name="login_description">Porfavor, inicia sesión para continuar</string>
+
+</resources>
